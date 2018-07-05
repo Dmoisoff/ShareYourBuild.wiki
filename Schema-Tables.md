@@ -1,7 +1,7 @@
 User Schema
 
 | column name   |Data-Types     | Details|
-| ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
+| ------------- |-------------| -----|
+| id      | integer | not null, primary key |
 | col 2 is      | centered      |   $12 |
 | zebra stripes | are neat      |    $1 |
