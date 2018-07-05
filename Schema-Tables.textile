@@ -1,0 +1,81 @@
+User Schema
+
+| column name   |Data-Types     | Details|
+| id      | integer | not null, primary key |
+| Username     | string      |   not null, unique, indexed |
+| Email     | string      |   not null, unique |
+| age     | integer      |   not null |
+| picture_url     | string      |   not null |
+| session_token     | string      |   not null, unique, indexed |
+| Password_digest     | string      |   not null |
+| create_at     | datetime      |   not null |
+| update_at     | datetime      |   not null |
+
+-index on username, unique: true
+-index on session_token, unique: true
+
+Project Schema
+
+| column name   |Data-Types     | Details|
+| id      | integer | not null, primary key |
+| title     | string | not null, unique |
+| author_id     | integer | not null |
+| view_count     | integer | not null |
+| featured     | Boolean | not null |
+
+Instructions Schema
+
+| column name   |Data-Types     | Details|
+| id      | integer | not null, primary key |
+| Project_id     | integer | not null |
+| Instruction_step # | integer | not null |
+| Body    | string | not null |
+
+Favorited Projects Schema
+
+| column name   |Data-Types     | Details|
+| id      | integer | not null, primary key |
+| Project_id     | integer | not null, unique |
+| User_id     | integer | not null, unique |
+
+Liked Projects Schema
+
+| column name   |Data-Types     | Details|
+| id      | integer | not null, primary key |
+| Project_id     | integer | not null, unique |
+| User_id     | integer | not null, unique |
+
+Images Schema
+
+| id      | integer | not null, primary key |
+| picture_url     | string | not null |
+
+Videos Schema
+
+| id      | integer | not null, primary key |
+| video_url     | string | not null |
+
+User_keyword_tags_joins_table
+
+| id      | integer | not null, primary key |
+| user_id      | integer | not null |
+| keyword_id      | integer | not null |
+
+Projects_keyword_tags_joins_table
+
+| id      | integer | not null, primary key |
+| keyword_id      | integer | not null |
+| project_id      | integer | not null |
+
+Images joins table
+
+| id      | integer | not null, primary key |
+| picture_id      | integer | not null |
+| instruction_id      | integer | not null |
+
+
+Videos joins table
+
+| id      | integer | not null, primary key |
+| picture_id      | integer | not null |
+| instruction_id      | integer | not null |
