@@ -32,6 +32,15 @@ Instructions Schema
 | Instruction_step # | integer | not null |
 | Body    | string | not null |
 
+Comments Schema
+
+| column name   |Data-Types     | Details|
+| id      | integer | not null, primary key |
+| Project_id     | integer | not null |
+| author_id | integer | not null |
+| Body    | string | not null |
+
+
 Favorited Projects Schema
 
 | column name   |Data-Types     | Details|
