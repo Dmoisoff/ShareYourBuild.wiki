@@ -1,0 +1,142 @@
+```
+{
+  entities: {
+
+    Project: {
+      1: {
+        id: 1,
+        title: "License Plate armor",
+        view_count: 945,
+        author_id: 11,
+        featured: True,
+        like_count: 467
+      },
+
+    Instructions: {
+      1: {
+        id: 1,
+        project_id: 1,
+        Instruction_step: 1
+        body: "get license plates"
+      },
+      2: {
+        id: 2,
+        project_id: 1,
+        Instruction_step: 2
+        body: "tape them to yourself"
+      },
+      3: {
+        id: 3,
+        project_id: 1,
+        Instruction_step: 3
+        body: "You now have armor"
+      },
+    },
+
+    users: {
+      11: {
+        id: 11,
+        username: "Junker Queen",
+        age: 33
+        email: junkyard@aol.com
+        picture_url:"https://pre00.deviantart.net/5b6d/th/pre/i/2017/242/3/0/junker_queen_in_digital__by_orroko-dblu1eq.png"
+      },
+      13: {
+        id: 13,
+        username: "Road Warrior",
+        age: 33
+        email: downunder@aol.com
+        picture_url: 'https://steamcdn-a.akamaihd.net/steam/apps/396130/header.jpg?t=1507330677'
+      },
+     images_table: {
+     3: {
+       id: 3,
+       picture_url: https://picclick.com/Bulk-Lot-of-7-License-Plate-Junk-Heap-292562831540.html#&gid=1&pid=1
+      },
+      4: {
+       id: 4,
+       picture_url: https://i5.walmartimages.com/asr/a2f2b866-32b4-4032-bef2-b209ff5e9b59_1.1049231185ee0b976c219a9a5521e587.jpeg
+      },
+      5: {
+       id: 5,
+       picture_url: http://i.imgur.com/ZReBpje.jpg?1
+      },
+
+     images_joins_table{
+      1: {
+       id: 1,
+       picture_id: 3
+       instructions_id: 1
+      },
+      2: {
+       id: 2,
+       picture_id: 4
+       instructions_id: 2
+      },
+       3: {
+       id: 3,
+       picture_id: 5
+       instructions_id: 3
+      },
+     }
+       video_joins_table{
+      1: {
+       id: 1,
+       video_id: 1
+       instructions_id: 3
+     },
+    }
+     videos_table{
+      1: {
+       id: 1,
+       video_url: https://www.youtube.com/watch?v=ZrGaSbHwUTo
+     },
+    keywords_table{
+     1:{
+       id: 1
+       keyword: Craft 
+    },
+     2:{
+       id: 2
+       keyword: Costumes 
+    },
+     3:{
+       id: 3
+       keyword: workshop 
+    }
+   },
+    keywords_joins_table{
+     1:{
+       id: 1
+       keyword_id: 1
+       project_id: 1 
+    },
+     2:{
+       id: 2
+       keyword_id: 2
+       project_id: 1 
+    },
+     3:{
+       id: 3
+       keyword_id: 3
+       project_id: 1 
+    }
+  },
+    comments_table{
+     1:{
+       id: 1
+       user_id: 13
+       project_id: 1 
+       Body: looks sick
+    },
+   }
+  ui: {
+    loading: true/false
+  },
+  errors: {
+    login: ["Incorrect username/password combination"],
+    chirpForm: ["Chirp body cannot be blank"],
+  },
+  session: { currentUserId: 25 }
+}
+```
