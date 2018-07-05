@@ -11,3 +11,14 @@ User Schema
 | Password_digest     | string      |   not null |
 | create_at     | datetime      |   not null |
 | update_at     | datetime      |   not null |
+-index on username, unique: true
+-index on session_token, unique: true
+
+Project Schema
+| column name   |Data-Types     | Details|
+| ------------- |-------------| -----|
+| id      | integer | not null, primary key |
+| title     | string | not null, unique |
+| author_id     | integer | not null |
+| view_count     | integer | not null |
+
