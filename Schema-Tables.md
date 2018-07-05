@@ -11,6 +11,7 @@ User Schema
 | Password_digest     | string      |   not null |
 | create_at     | datetime      |   not null |
 | update_at     | datetime      |   not null |
+
 -index on username, unique: true
 -index on session_token, unique: true
 
