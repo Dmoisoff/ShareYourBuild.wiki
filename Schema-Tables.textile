@@ -21,6 +21,7 @@ Project Schema
 | title     | string | not null, unique |
 | author_id     | integer | not null |
 | view_count     | integer | not null |
+| like_count     | integer | not null |
 | featured     | Boolean | not null |
 
 Instructions Schema
