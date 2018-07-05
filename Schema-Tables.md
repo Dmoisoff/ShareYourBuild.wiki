@@ -15,6 +15,7 @@ User Schema
 -index on session_token, unique: true
 
 Project Schema
+
 | column name   |Data-Types     | Details|
 | ------------- |-------------| -----|
 | id      | integer | not null, primary key |
