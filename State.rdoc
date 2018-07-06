@@ -48,7 +48,7 @@
         email: downunder@aol.com
         picture_url: 'https://steamcdn-a.akamaihd.net/steam/apps/396130/header.jpg?t=1507330677'
       },
-     images_table: {
+     images: {
      3: {
        id: 3,
        picture_url: https://picclick.com/Bulk-Lot-of-7-License-Plate-Junk-Heap-292562831540.html#&gid=1&pid=1
@@ -62,7 +62,7 @@
        picture_url: http://i.imgur.com/ZReBpje.jpg?1
       },
 
-     images_joins_table{
+     images_joins{
       1: {
        id: 1,
        picture_id: 3
@@ -79,19 +79,19 @@
        instructions_id: 3
       },
      }
-       video_joins_table{
+       video_joins{
       1: {
        id: 1,
        video_id: 1
        instructions_id: 3
      },
     }
-     videos_table{
+     videos{
       1: {
        id: 1,
        video_url: https://www.youtube.com/watch?v=ZrGaSbHwUTo
      },
-    keywords_table{
+    keywords{
      1:{
        id: 1
        keyword: Craft 
@@ -105,7 +105,7 @@
        keyword: workshop 
     }
    },
-    keywords_joins_table{
+    keywords_joins{
      1:{
        id: 1
        keyword_id: 1
@@ -122,7 +122,7 @@
        project_id: 1 
     }
   },
-    comments_table{
+    comments{
      1:{
        id: 1
        user_id: 13
