@@ -62,10 +62,13 @@
        user_id: 13
        project_id: 1 
        Body: looks sick
-    },
+    }
    }
   ui: {
     loading: true/false
   }
+  errors: {
+  login: ['incorrect login information]
+  Instructions: ['Instructions can't be blank']
 }
 ```
