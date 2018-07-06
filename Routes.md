@@ -4,6 +4,7 @@
 # API Endpoints
 ## Users
 * POST /api/users - Sign up
+* GET /api/users/:id/projects - gets all the projects for a user
 
 ## Session
 * POST /api/session - Log in
@@ -26,3 +27,12 @@
 * POST /api/projects/:id/Instruction - Create an instruction for a project
 
 # Frontend Routes
+* #/ - Root page
+* #/login
+* #/signup
+* #/username - homepage for user
+* #/username/projects - The user's projects
+* #/username/settings - settings
+* #/project/keyword - Show all the projects for keyword (keyword is my wildcard for the catagories)
+* #/project/:id - shows one project
+* #/project/:id/Instructions - Shows the create/edit page for projects
