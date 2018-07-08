@@ -11,6 +11,8 @@
         featured: True,
         like_count: 467
         Keywords: [Craft, Costumes, Workshop]
+        body: "Here is how you make cool armor"
+        images: [ ]
       },
 
     Instructions: {
@@ -65,15 +67,15 @@
        id: 1
        user_id: 13
        project_id: 1 
-       Body: looks sick
+       Body: 'looks sick!'
     }
    }
   ui: {
     loading: true/false
   }
   errors: {
-  signup: [Please use a password that is greater than five characters, That username has already been taken]
-  login: ['incorrect login information]
+  signup: ['Please use a password that is greater than five characters', 'That username has already been taken']
+  login: ['incorrect login information']
   Instructions: ['Instructions can't be blank before saving / creating the next step']
   Comment form: ['Comment form can not be emtpy']
   }
