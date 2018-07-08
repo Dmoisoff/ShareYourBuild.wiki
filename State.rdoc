@@ -72,7 +72,13 @@
     loading: true/false
   }
   errors: {
+  signup: [Please use a password that is greater than five characters, That username has already been taken]
   login: ['incorrect login information]
-  Instructions: ['Instructions can't be blank before saving or creating the next step']
+  Instructions: ['Instructions can't be blank before saving / creating the next step']
+  Comment form: ['Comment form can not be emtpy']
+  }
+  session: {
+  session_token: 2
+  }
 }
 ```
