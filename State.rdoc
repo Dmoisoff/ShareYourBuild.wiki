@@ -73,6 +73,6 @@
   }
   errors: {
   login: ['incorrect login information]
-  Instructions: ['Instructions can't be blank']
+  Instructions: ['Instructions can't be blank before saving or creating the next step']
 }
 ```
