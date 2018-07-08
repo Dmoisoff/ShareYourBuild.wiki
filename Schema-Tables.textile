@@ -5,7 +5,6 @@ User Schema
 | Username     | string      |   not null, unique, indexed |
 | Email     | string      |   not null, unique |
 | age     | integer      |   not null |
-| picture_url     | string      |   not null |
 | session_token     | string      |   not null, unique, indexed |
 | Password_digest     | string      |   not null |
 | create_at     | datetime      |   not null |
@@ -23,6 +22,8 @@ Project Schema
 | view_count     | integer | not null |
 | like_count     | integer | not null |
 | featured     | Boolean | not null |
+| picture_url     | string      |   not null |
+| video_url     | string | not null |
 
 Instructions Schema
 
@@ -31,6 +32,8 @@ Instructions Schema
 | Project_id     | integer | not null |
 | Instruction_step # | integer | not null |
 | Body    | string | not null |
+| picture_url     | string      |   not null |
+| video_url     | string | not null |
 
 Comments Schema
 
@@ -55,15 +58,6 @@ Liked Projects Schema
 | Project_id     | integer | not null, unique |
 | User_id     | integer | not null, unique |
 
-Images Schema
-
-| id      | integer | not null, primary key |
-| picture_url     | string | not null |
-
-Videos Schema
-
-| id      | integer | not null, primary key |
-| video_url     | string | not null |
 
 User_keyword_tags_joins_table
 
@@ -76,16 +70,3 @@ Projects_keyword_tags_joins_table
 | id      | integer | not null, primary key |
 | keyword_id      | integer | not null |
 | project_id      | integer | not null |
-
-Images joins table
-
-| id      | integer | not null, primary key |
-| picture_id      | integer | not null |
-| instruction_id      | integer | not null |
-
-
-Videos joins table
-
-| id      | integer | not null, primary key |
-| picture_id      | integer | not null |
-| instruction_id      | integer | not null |
