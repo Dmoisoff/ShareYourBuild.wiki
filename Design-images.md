@@ -1,6 +1,20 @@
-Here is a template of the Homepage
 
+* Root
+  * App
+    * NavBar
+    * MainPage
+    * Footer
+Note: NavBar and Footer appear on every page, while all routed components render in MainPage
+
+Here is a template of the Homepage
 ![](https://i.imgur.com/qLUocSK.png)
+
+NavBar: Search
+* state: projects
+* components:
+  * SearchContainer & Search
+    * SearchIndex (props: keywords, projects)
+      * SearchIndexItem (props: keywords or project[:title]
 
 Here is a template of the Login and Sign up Pages
 ![](https://i.imgur.com/Ip0vcEj.png)
@@ -8,6 +22,14 @@ Here is a template of the Login and Sign up Pages
 
 Here is a template of the index page for each keyword
 ![](https://i.imgur.com/041LfHY.png)
+
+
+* State: errors.login
+* components:
+  * SignupUserContainer & SignupUser or LoginUserContainer & LoginUser
+     * SessionForm, reused for signup & login
+        * props: generalized action dispatch thunk to either signup or login user
+        * Local component state: username, password & image_url
 
 Here is a template for the project show page
 ![](https://i.imgur.com/ih93G0V.png)
