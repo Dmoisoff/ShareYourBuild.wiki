@@ -6,7 +6,7 @@
     * Footer
 Note: NavBar and Footer appear on every page, while all routed components render in MainPage
 
-Here is a template of the Homepage
+Here is a template of the App root directory
 
 ![](https://i.imgur.com/qLUocSK.png)
 
