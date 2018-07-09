@@ -8,4 +8,4 @@ Welcome to the ShareYourBuild wiki!
 
 [Schema Tables Link](https://github.com/Dmoisoff/ShareYourBuild/wiki/Schema-Tables)
 
-[State Link](https://github.com/Dmoisoff/ShareYourBuild/wiki/State)
+[Sample State Link](https://github.com/Dmoisoff/ShareYourBuild/wiki/State)
