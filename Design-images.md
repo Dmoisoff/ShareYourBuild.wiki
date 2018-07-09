@@ -52,7 +52,7 @@ Here is the User profile page
 
 Here is a template for the project show page
 
-![](https://i.imgur.com/ih93G0V.png)
+![](https://i.imgur.com/ExjfZLp.png)
 
 *components:
   * UserProfile & Project
@@ -62,7 +62,7 @@ Here is a template for the project show page
 
 Here is a template for creating projects
 
-![](https://i.imgur.com/2oO1dlG.png)
+![](https://i.imgur.com/tdDPb5u.png)
 
 *components:
   * Instruction
