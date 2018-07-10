@@ -32,7 +32,6 @@
 * #/signup
 * #/username - homepage for user
 * #/username/projects - The user's projects
-* #/username/settings - settings
 * #/project/keyword - Show all the projects for keyword (keyword is my wildcard for the catagories)
 * #/project/:id - shows one project
 * #/project/:id/Instructions - Shows the create/edit page for projects
