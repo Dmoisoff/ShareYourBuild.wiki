@@ -12,6 +12,7 @@
 
 ## Projects
 * GET /api/projects - Display all projects
+* GET /api/projects/:keyword - Display projects based on keyword
 * POST /api/projects - Create new project
 * DELETE /api/project/:id - Delete project
 * GET /api/project/:id - Search for post
@@ -32,6 +33,6 @@
 * #/signup
 * #/username - homepage for user
 * #/username/projects - The user's projects
-* #/project/keyword - Show all the projects for keyword (keyword is my wildcard for the catagories)
+* #/project/:keyword - Show all the projects for keyword (keyword is my wildcard for the catagories)
 * #/project/:id - shows one project
 * #/project/:id/Instructions - Shows the create/edit page for projects
