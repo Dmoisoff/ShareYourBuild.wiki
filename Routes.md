@@ -4,7 +4,6 @@
 # API Endpoints
 ## Users
 * POST /api/users - Sign up
-* GET /api/users/:id/projects - gets all the projects for a user
 
 ## Session
 * POST /api/session - Log in
@@ -17,6 +16,7 @@
 * DELETE /api/project/:id - Delete project
 * GET /api/project/:id - Search for post
 * PATCH api/project/:id - Update project
+* GET /api/users/:id/projects - gets all the projects for a user
 
 ## Comments
 * DELETE /api/comments/:id - Remove comment
