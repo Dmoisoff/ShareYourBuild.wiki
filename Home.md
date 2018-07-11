@@ -10,4 +10,4 @@ Welcome to the ShareYourBuild wiki!
 
 [Sample State Link](https://github.com/Dmoisoff/ShareYourBuild/wiki/Sample-State)
 
-[Share Your Build Link](https://share-your-build.herokuapp.com/)
+[Share Your Build Website Link](https://share-your-build.herokuapp.com/)
