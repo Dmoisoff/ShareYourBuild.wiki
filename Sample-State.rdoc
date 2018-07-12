@@ -8,6 +8,7 @@
         title: "License Plate armor",
         view_count: 945,
         author_id: 11,
+        author_username: "Junker Queen"
         featured: True,
         like_count: 467
         Keywords: [Craft, Costumes, Workshop]
