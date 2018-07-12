@@ -17,7 +17,7 @@ Project Schema
 
 | column name   |Data-Types     | Details|
 | id      | integer | not null, primary key |
-| title     | string | not null, unique |
+| title     | string | not null |
 | author_id     | integer | not null |
 | view_count     | integer | not null |
 | featured     | Boolean | not null |
