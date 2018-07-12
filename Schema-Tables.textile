@@ -22,7 +22,7 @@ Project Schema
 | view_count     | integer | not null |
 | featured     | Boolean | not null |
 | picture_url     | string      |   not null |
-| video_url     | string | not null |
+
 
 Instructions Schema
 
