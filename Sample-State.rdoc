@@ -11,7 +11,7 @@
         author_username: "Junker Queen"
         featured: True,
         like_count: 467
-        Keywords: [Craft, Costumes, Workshop]
+        keyWords: [Craft, Costumes, Workshop]
       },
 
     Instructions: {
