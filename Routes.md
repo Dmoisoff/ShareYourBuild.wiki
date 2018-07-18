@@ -26,6 +26,7 @@
 * PATCH /api/instruction/:id - Update instruction for a project
 * DELETE /api/instruction/:id - Delete instruction for a project
 * POST /api/projects/:id/Instruction - Create an instruction for a project
+* GET /api/projects/:id/Instruction - Get all the instructions for a single project
 
 # Frontend Routes
 * #/ - Root page
